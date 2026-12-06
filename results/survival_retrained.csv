@@ -1,0 +1,25 @@
+dataset,rate,model,n,survival,CI,diff_vs_lemma_filtered,diff_CI,sig
+hotpotqa,0.2,lemma_filtered,137,81.75182481751825,"[75.2, 87.6]",0.0,"[0.0, 0.0]",False
+hotpotqa,0.2,surface_filtered,137,84.67153284671532,"[78.1, 89.8]",2.9197080291970803,"[-0.7, 6.6]",False
+hotpotqa,0.2,lemma_unfiltered,137,83.21167883211679,"[76.6, 89.1]",1.4598540145985401,"[-2.9, 5.8]",False
+hotpotqa,0.2,released,137,81.75182481751825,"[74.5, 87.6]",0.0,"[-6.6, 5.8]",False
+hotpotqa,0.33,lemma_filtered,137,93.43065693430657,"[89.1, 97.1]",0.0,"[0.0, 0.0]",False
+hotpotqa,0.33,surface_filtered,137,93.43065693430657,"[89.1, 97.1]",0.0,"[-2.9, 2.9]",False
+hotpotqa,0.33,lemma_unfiltered,137,91.24087591240875,"[86.1, 95.6]",-2.18978102189781,"[-5.8, 0.7]",False
+hotpotqa,0.33,released,137,92.7007299270073,"[88.3, 96.4]",-0.7299270072992701,"[-4.4, 2.9]",False
+musique,0.2,lemma_filtered,142,86.61971830985915,"[81.0, 92.3]",0.0,"[0.0, 0.0]",False
+musique,0.2,surface_filtered,142,84.50704225352112,"[78.2, 90.2]",-2.112676056338028,"[-5.6, 0.7]",False
+musique,0.2,lemma_unfiltered,142,84.50704225352112,"[78.2, 90.1]",-2.112676056338028,"[-6.3, 2.1]",False
+musique,0.2,released,142,90.14084507042254,"[85.2, 94.4]",3.5211267605633805,"[-1.4, 8.5]",False
+musique,0.33,lemma_filtered,142,95.07042253521126,"[91.5, 98.6]",0.0,"[0.0, 0.0]",False
+musique,0.33,surface_filtered,142,95.77464788732394,"[92.3, 98.6]",0.7042253521126761,"[-1.4, 2.8]",False
+musique,0.33,lemma_unfiltered,142,95.77464788732394,"[92.3, 98.6]",0.7042253521126761,"[-1.4, 2.8]",False
+musique,0.33,released,142,95.07042253521126,"[91.5, 97.9]",0.0,"[-3.5, 3.5]",False
+narrativeqa,0.2,lemma_filtered,100,69.0,"[54.6, 81.9]",0.0,"[0.0, 0.0]",False
+narrativeqa,0.2,surface_filtered,100,69.0,"[56.8, 80.7]",0.0,"[-2.7, 3.2]",False
+narrativeqa,0.2,lemma_unfiltered,100,70.0,"[57.1, 82.2]",1.0,"[-2.0, 4.5]",False
+narrativeqa,0.2,released,100,71.0,"[59.1, 82.2]",2.0,"[-3.2, 7.5]",False
+narrativeqa,0.33,lemma_filtered,100,80.0,"[68.2, 90.5]",0.0,"[0.0, 0.0]",False
+narrativeqa,0.33,surface_filtered,100,82.0,"[72.4, 90.2]",2.0,"[-2.1, 7.4]",False
+narrativeqa,0.33,lemma_unfiltered,100,78.0,"[66.7, 87.2]",-2.0,"[-5.9, 1.9]",False
+narrativeqa,0.33,released,100,83.0,"[71.6, 92.9]",3.0,"[-1.9, 8.2]",False

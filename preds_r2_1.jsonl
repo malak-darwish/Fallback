@@ -1,0 +1,303 @@
+{"pid": "99baf7d0f404fc7d", "pred": "Pueraria", "n_prompt_tokens": 579, "lp_first": -2.3841855067985307e-07, "lp_mean": -0.00013615066381333918, "lp_min": -0.00025340684805996716}
+{"pid": "8bf1f91eb6de0971", "pred": "Atlantic Ocean", "n_prompt_tokens": 762, "lp_first": -0.0002022777043748647, "lp_mean": -0.010751912373810532, "lp_min": -0.03204737976193428}
+{"pid": "8cfbc1625d622ae1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 879, "lp_first": -0.00829028245061636, "lp_mean": -0.0021589401327219092, "lp_min": -0.00829028245061636}
+{"pid": "e542edc3bccb3b05", "pred": "Albert Park", "n_prompt_tokens": 1044, "lp_first": -0.0013625870924443007, "lp_mean": -0.0005115307849337114, "lp_min": -0.0013625870924443007}
+{"pid": "c06b5ad363d85a53", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1425, "lp_first": -0.005764526780694723, "lp_mean": -0.0016267612343654036, "lp_min": -0.005764526780694723}
+{"pid": "76bf530e43ae2ee1", "pred": "Allure", "n_prompt_tokens": 1190, "lp_first": -0.00020466140995267779, "lp_mean": -0.0006765467938597188, "lp_min": -0.0018242637161165476}
+{"pid": "c56b021ffb53d81f", "pred": "Mario Kempes", "n_prompt_tokens": 1431, "lp_first": -0.010607763193547726, "lp_mean": -0.004603609280735554, "lp_min": -0.010607763193547726}
+{"pid": "62c61a8cdd702a2d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1245, "lp_first": -0.8452986478805542, "lp_mean": -0.16961567224061583, "lp_min": -0.8452986478805542}
+{"pid": "2b1bf840b36c301d", "pred": "Sire Records", "n_prompt_tokens": 1408, "lp_first": -0.019247429445385933, "lp_mean": -0.004893593899623738, "lp_min": -0.019247429445385933}
+{"pid": "4a73be83b9ac3043", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1578, "lp_first": -0.0034487314987927675, "lp_mean": -0.0013876580022042617, "lp_min": -0.0034487314987927675}
+{"pid": "03c10900ac89bef9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1412, "lp_first": -0.0007909983396530151, "lp_mean": -0.0007753769400551391, "lp_min": -0.0029133993666619062}
+{"pid": "7b02b90092b13cb3", "pred": "Louisville", "n_prompt_tokens": 1375, "lp_first": -0.028438853099942207, "lp_mean": -0.06649228493885555, "lp_min": -0.17102715373039246}
+{"pid": "b0bd0a6fa1dfc6c7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1522, "lp_first": -0.10535004734992981, "lp_mean": -0.021738713644299423, "lp_min": -0.10535004734992981}
+{"pid": "e0fe3e00d111ad9d", "pred": "Mimosa", "n_prompt_tokens": 1521, "lp_first": -0.007760730572044849, "lp_mean": -0.0020034788342400134, "lp_min": -0.007760730572044849}
+{"pid": "1dce00bf71993f17", "pred": "Atlantic", "n_prompt_tokens": 1621, "lp_first": -0.08715356141328812, "lp_mean": -0.051107279025018215, "lp_min": -0.08715356141328812}
+{"pid": "3123c46c78423da3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1230, "lp_first": -0.037219397723674774, "lp_mean": -0.008028136486245785, "lp_min": -0.037219397723674774}
+{"pid": "910117bb9aee5f7b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1594, "lp_first": -0.0039245267398655415, "lp_mean": -0.001278356341390463, "lp_min": -0.0039245267398655415}
+{"pid": "986da4dd0f095713", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1774, "lp_first": -0.12379585206508636, "lp_mean": -0.025313564920907083, "lp_min": -0.12379585206508636}
+{"pid": "844a4509d610a4b1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1778, "lp_first": -0.0009136793087236583, "lp_mean": -0.0007349360451371467, "lp_min": -0.00262880208902061}
+{"pid": "c0e9456aaf63f911", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2147, "lp_first": -0.0009478605352342129, "lp_mean": -0.0007657866502086108, "lp_min": -0.0024547225330024958}
+{"pid": "d0738151e86311b7", "pred": "Golestan Province, Iran", "n_prompt_tokens": 2593, "lp_first": -0.0014303225325420499, "lp_mean": -0.07524543206246952, "lp_min": -0.25609299540519714}
+{"pid": "00dfa548917e396f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2069, "lp_first": -0.006315156817436218, "lp_mean": -0.0015910749165414018, "lp_min": -0.006315156817436218}
+{"pid": "c5d462e38718097f", "pred": "Dracula", "n_prompt_tokens": 2086, "lp_first": -0.04475008323788643, "lp_mean": -0.01498440145466399, "lp_min": -0.04475008323788643}
+{"pid": "139de035acfb45b7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2016, "lp_first": -0.00829323846846819, "lp_mean": -0.0020372169063193725, "lp_min": -0.00829323846846819}
+{"pid": "58c86132ab55c799", "pred": "Steel Venom", "n_prompt_tokens": 2061, "lp_first": -0.3643189072608948, "lp_mean": -0.12211639639766265, "lp_min": -0.3643189072608948}
+{"pid": "3461493d731bb3d9", "pred": "Tongshanjiabu", "n_prompt_tokens": 2450, "lp_first": -0.24277158081531525, "lp_mean": -0.047803366515166444, "lp_min": -0.24277158081531525}
+{"pid": "2817fb7c8206d697", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2330, "lp_first": -0.002078993245959282, "lp_mean": -0.0010366363378125243, "lp_min": -0.0024590035900473595}
+{"pid": "3d3eb3d2b61322e7", "pred": "To discuss Socrates' impending execution and persuade him to escape.", "n_prompt_tokens": 1534, "lp_first": -0.00414310721680522, "lp_mean": -0.2144547230409261, "lp_min": -1.3789728879928589}
+{"pid": "8bb1ce3fe4a0dc35", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1533, "lp_first": -1.3687689304351807, "lp_mean": -0.27402061442462583, "lp_min": -1.3687689304351807}
+{"pid": "33cff8902f55b33d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1536, "lp_first": -0.08109109103679657, "lp_mean": -0.016717039356990426, "lp_min": -0.08109109103679657}
+{"pid": "8d5963c5e6cc438f", "pred": "Willingly accept laws and justice.", "n_prompt_tokens": 1538, "lp_first": -0.7015469074249268, "lp_mean": -0.32068031171749883, "lp_min": -0.9521661400794983}
+{"pid": "9a0ade9d15036baf", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 1539, "lp_first": -0.21365144848823547, "lp_mean": -0.04307505665783538, "lp_min": -0.21365144848823547}
+{"pid": "f66f8105e5d52ec1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2753, "lp_first": -0.022752655670046806, "lp_mean": -0.005086898425815889, "lp_min": -0.022752655670046806}
+{"pid": "28f3a5ba48a00b4f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2469, "lp_first": -0.0030538849532604218, "lp_mean": -0.0012454269262889284, "lp_min": -0.0030538849532604218}
+{"pid": "6c10b520da8981b7", "pred": "Cortina d'Ampezzo, which is located in the Dolomites region of northeastern Italy.", "n_prompt_tokens": 2760, "lp_first": -0.044759999960660934, "lp_mean": -0.0829370635230154, "lp_min": -1.1270146369934082}
+{"pid": "bf982e3ef3c14d47", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2654, "lp_first": -0.011306263506412506, "lp_mean": -0.003019637955731014, "lp_min": -0.011306263506412506}
+{"pid": "725a4b5ae3b24071", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2178, "lp_first": -0.009470890276134014, "lp_mean": -0.0026339272288169015, "lp_min": -0.009470890276134014}
+{"pid": "ac0a360678d24479", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2363, "lp_first": -0.017645517364144325, "lp_mean": -0.004127199741469667, "lp_min": -0.017645517364144325}
+{"pid": "0d77301d64e339c5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2662, "lp_first": -0.007066022139042616, "lp_mean": -0.0017908725574670825, "lp_min": -0.007066022139042616}
+{"pid": "c8bdd72377971121", "pred": "Lev Yilmaz", "n_prompt_tokens": 2081, "lp_first": -0.00020037073409184813, "lp_mean": -4.094497607335749e-05, "lp_min": -0.00020037073409184813}
+{"pid": "11c096ebe1d0182b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2389, "lp_first": -0.006399258971214294, "lp_mean": -0.0020205408676702064, "lp_min": -0.006399258971214294}
+{"pid": "ae83ef646a1c8ef1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2372, "lp_first": -0.005646232981234789, "lp_mean": -0.0017063866436728859, "lp_min": -0.005646232981234789}
+{"pid": "f11d76838e3c324b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2179, "lp_first": -0.015969472005963326, "lp_mean": -0.003930094567476772, "lp_min": -0.015969472005963326}
+{"pid": "f99bb75cf3e36e3f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3056, "lp_first": -0.2372281849384308, "lp_mean": -0.048113136770552956, "lp_min": -0.2372281849384308}
+{"pid": "82d7fa21d2f68217", "pred": "Tupac Shakur", "n_prompt_tokens": 2390, "lp_first": -0.36942195892333984, "lp_mean": -0.06337520767927647, "lp_min": -0.36942195892333984}
+{"pid": "12862cde230fe38f", "pred": "A grand, isolated estate with a dark history.", "n_prompt_tokens": 2004, "lp_first": -0.20879927277565002, "lp_mean": -0.468859742334561, "lp_min": -1.315285325050354}
+{"pid": "ba4dc76f26b47cf5", "pred": "Vendome", "n_prompt_tokens": 2004, "lp_first": -0.03278136998414993, "lp_mean": -0.00929510517718768, "lp_min": -0.03278136998414993}
+{"pid": "405cda812ceab9a7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2511, "lp_first": -0.009745048359036446, "lp_mean": -0.002504293886158848, "lp_min": -0.009745048359036446}
+{"pid": "15ace13dd23992a7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2009, "lp_first": -0.038870323449373245, "lp_mean": -0.008329971813691373, "lp_min": -0.038870323449373245}
+{"pid": "0f34cb614497d8ab", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2010, "lp_first": -0.005614701192826033, "lp_mean": -0.0015718762308097212, "lp_min": -0.005614701192826033}
+{"pid": "326c8c1cee5de389", "pred": "Jaleel White", "n_prompt_tokens": 2372, "lp_first": -0.021875284612178802, "lp_mean": -0.0043956077062375695, "lp_min": -0.021875284612178802}
+{"pid": "724038b7e063e42d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2017, "lp_first": -0.15018805861473083, "lp_mean": -0.030440927625204495, "lp_min": -0.15018805861473083}
+{"pid": "4acd74d5cb3ca87f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2558, "lp_first": -0.17994332313537598, "lp_mean": -0.036936873372178526, "lp_min": -0.17994332313537598}
+{"pid": "67a6555b5313e98b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2044, "lp_first": -0.5841938257217407, "lp_mean": -0.11752352595162847, "lp_min": -0.5841938257217407}
+{"pid": "080507d1d014efd5", "pred": "Pierre Grassou", "n_prompt_tokens": 2043, "lp_first": -0.006039938889443874, "lp_mean": -0.0012116355708712944, "lp_min": -0.006039938889443874}
+{"pid": "79ffa71fb29b5f3f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2047, "lp_first": -0.0028335205279290676, "lp_mean": -0.0010473638571056655, "lp_min": -0.0028335205279290676}
+{"pid": "e03fd12d91d89665", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2711, "lp_first": -0.701556384563446, "lp_mean": -0.14104176363434817, "lp_min": -0.701556384563446}
+{"pid": "f291d6d503f87dd3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2049, "lp_first": -0.0022580146323889494, "lp_mean": -0.0012209085302856693, "lp_min": -0.0036814315244555473}
+{"pid": "473d235f5a6b8b59", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4898, "lp_first": -0.0011024356354027987, "lp_mean": -0.0008566841774154454, "lp_min": -0.002920887665823102}
+{"pid": "3ec7eba6be69f7c1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2540, "lp_first": -0.0009046276099979877, "lp_mean": -0.000850892345624743, "lp_min": -0.002979603596031666}
+{"pid": "c575bd2bc7ea4d7b", "pred": "Lavinia Greenlaw and N\u00e2z\u0131m Hikmet both received the International Peace Prize.", "n_prompt_tokens": 2922, "lp_first": -0.8234617114067078, "lp_mean": -0.07856541728206592, "lp_min": -0.8234617114067078}
+{"pid": "30d09b7174250589", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2545, "lp_first": -0.011078749783337116, "lp_mean": -0.0028291203983826564, "lp_min": -0.011078749783337116}
+{"pid": "b8a2abd46e82e63b", "pred": "Neighbours", "n_prompt_tokens": 2465, "lp_first": -0.8787084817886353, "lp_mean": -0.2929048935518684, "lp_min": -0.8787084817886353}
+{"pid": "64e513b79daf5cef", "pred": "Eileen Atkins", "n_prompt_tokens": 2512, "lp_first": -0.007592629641294479, "lp_mean": -0.002235238576759002, "lp_min": -0.007592629641294479}
+{"pid": "96afe47d2edf6bf5", "pred": "Yes", "n_prompt_tokens": 2742, "lp_first": -0.8541747331619263, "lp_mean": -0.4271674092087778, "lp_min": -0.8541747331619263}
+{"pid": "f070bffba1533b4b", "pred": "2000 Sydney Olympics", "n_prompt_tokens": 2778, "lp_first": -0.21676990389823914, "lp_mean": -0.146000606659193, "lp_min": -0.6008731722831726}
+{"pid": "625aac643f8712cd", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3687, "lp_first": -0.0011432785540819168, "lp_mean": -0.0008643728897368419, "lp_min": -0.002968787681311369}
+{"pid": "2ee18a8f0939dd17", "pred": "A&R Year Syco 2021", "n_prompt_tokens": 2923, "lp_first": -0.6171398758888245, "lp_mean": -0.23461671613830892, "lp_min": -0.8454543352127075}
+{"pid": "22c4da9e2da025c9", "pred": "Deftones", "n_prompt_tokens": 3024, "lp_first": -0.002826150506734848, "lp_mean": -0.0007689383355256041, "lp_min": -0.002826150506734848}
+{"pid": "b1862f11ff6079d9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2845, "lp_first": -0.6437867283821106, "lp_mean": -0.1295730117650237, "lp_min": -0.6437867283821106}
+{"pid": "554c9cc9a1a3bd4f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2791, "lp_first": -0.1101713702082634, "lp_mean": -0.02256664019150776, "lp_min": -0.1101713702082634}
+{"pid": "9f6da85c5bec20e7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3200, "lp_first": -0.04239622503519058, "lp_mean": -0.009076433963400632, "lp_min": -0.04239622503519058}
+{"pid": "37c37f4b3ca05f53", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2780, "lp_first": -0.12004344165325165, "lp_mean": -0.024585774412116734, "lp_min": -0.12004344165325165}
+{"pid": "1168c9702544f963", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3654, "lp_first": -0.11214280873537064, "lp_mean": -0.02306634226915776, "lp_min": -0.11214280873537064}
+{"pid": "8b56520af20b7e73", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2168, "lp_first": -0.0004345426568761468, "lp_mean": -0.0005824939515150617, "lp_min": -0.002265507820993662}
+{"pid": "e167ad57e1b87029", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2167, "lp_first": -0.00021896349790040404, "lp_mean": -0.0005596314381364209, "lp_min": -0.0023952622432261705}
+{"pid": "11dfd9fd0cd97071", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2169, "lp_first": -0.0006555553991347551, "lp_mean": -0.0006806290475651622, "lp_min": -0.002559126354753971}
+{"pid": "92cf8d144a0b14cd", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2169, "lp_first": -0.00017414960893802345, "lp_mean": -0.00044153249482405956, "lp_min": -0.0019299230771139264}
+{"pid": "065c8969bd1ccd4d", "pred": "2013", "n_prompt_tokens": 2671, "lp_first": -0.09517743438482285, "lp_mean": -0.01910774008329099, "lp_min": -0.09517743438482285}
+{"pid": "d0af813211a14d93", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3047, "lp_first": -0.0011560192797333002, "lp_mean": -0.000874810903587786, "lp_min": -0.002837562235072255}
+{"pid": "037890252ffc2791", "pred": "Tanzania", "n_prompt_tokens": 3250, "lp_first": -0.30883103609085083, "lp_mean": -0.07724524828586254, "lp_min": -0.30883103609085083}
+{"pid": "1336ee7c79fa0e03", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3534, "lp_first": -0.000898077036254108, "lp_mean": -0.0008412742517975857, "lp_min": -0.0028700134716928005}
+{"pid": "de045efc01ff5863", "pred": "Keith Morris", "n_prompt_tokens": 3157, "lp_first": -0.00016234986833296716, "lp_mean": -5.892470676371886e-05, "lp_min": -0.00016234986833296716}
+{"pid": "2441d9952ad0d71d", "pred": "2017", "n_prompt_tokens": 2723, "lp_first": -0.009176223538815975, "lp_mean": -0.05710692972570541, "lp_min": -0.2763126492500305}
+{"pid": "b6d00e5a0db3fd43", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3080, "lp_first": -0.010715092532336712, "lp_mean": -0.002793164604372578, "lp_min": -0.010715092532336712}
+{"pid": "1b6e446532e7b97f", "pred": "Not enough info", "n_prompt_tokens": 2253, "lp_first": -1.9879719018936157, "lp_mean": -0.5724052512377966, "lp_min": -1.9879719018936157}
+{"pid": "3527b8386b46824b", "pred": "Cornish Horror", "n_prompt_tokens": 2255, "lp_first": -0.4003194570541382, "lp_mean": -0.20781084257396287, "lp_min": -0.4255649149417877}
+{"pid": "acf34daff7f997e9", "pred": "1733", "n_prompt_tokens": 2997, "lp_first": -0.05116342380642891, "lp_mean": -0.01376162537089698, "lp_min": -0.05116342380642891}
+{"pid": "17785e9350628c55", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2257, "lp_first": -0.5606475472450256, "lp_mean": -0.11273943935902934, "lp_min": -0.5606475472450256}
+{"pid": "f491d317d9c855d1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4005, "lp_first": -0.07219173014163971, "lp_mean": -0.015159014849268715, "lp_min": -0.07219173014163971}
+{"pid": "ded85bca98b0133b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2265, "lp_first": -0.18969407677650452, "lp_mean": -0.03853086219660327, "lp_min": -0.18969407677650452}
+{"pid": "33af4f29cae457f5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3148, "lp_first": -0.7499001622200012, "lp_mean": -0.15065245135874647, "lp_min": -0.7499001622200012}
+{"pid": "3f513439fb8649f1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3224, "lp_first": -0.010191661305725574, "lp_mean": -0.002661883675500576, "lp_min": -0.010191661305725574}
+{"pid": "1263abeddcab276f", "pred": "Minsk Region", "n_prompt_tokens": 3869, "lp_first": -0.669105052947998, "lp_mean": -0.2664500240334746, "lp_min": -0.669105052947998}
+{"pid": "2cb737a237ec20d1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4032, "lp_first": -0.854768693447113, "lp_mean": -0.17145076349061128, "lp_min": -0.854768693447113}
+{"pid": "634d42ca6cdbb7e9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3204, "lp_first": -0.3241773247718811, "lp_mean": -0.06542682758627053, "lp_min": -0.3241773247718811}
+{"pid": "25d2d976ea86508b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2469, "lp_first": -0.005344863515347242, "lp_mean": -0.0014848748742224416, "lp_min": -0.005344863515347242}
+{"pid": "a98a7fa344895a95", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3145, "lp_first": -0.016124440357089043, "lp_mean": -0.0038779844071541447, "lp_min": -0.016124440357089043}
+{"pid": "347cd8ac2009cd03", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3913, "lp_first": -0.4764115810394287, "lp_mean": -0.09560963038929912, "lp_min": -0.4764115810394287}
+{"pid": "bbcdf6ecadb5fadb", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3863, "lp_first": -0.006611141376197338, "lp_mean": -0.002107025816985697, "lp_min": -0.006611141376197338}
+{"pid": "61e7166df16426ff", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3439, "lp_first": -0.11514009535312653, "lp_mean": -0.023739680060589307, "lp_min": -0.11514009535312653}
+{"pid": "c61a71756ce72455", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2996, "lp_first": -0.6998732089996338, "lp_mean": -0.14068256865830336, "lp_min": -0.6998732089996338}
+{"pid": "8e0e790087e7e56b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3446, "lp_first": -0.09961046278476715, "lp_mean": -0.02036758807334991, "lp_min": -0.09961046278476715}
+{"pid": "0e1111bfcd8dc86b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4154, "lp_first": -0.001649211160838604, "lp_mean": -0.0012319493860559305, "lp_min": -0.004097519442439079}
+{"pid": "aee73414d9637537", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3384, "lp_first": -0.007414087653160095, "lp_mean": -0.0021535147996473826, "lp_min": -0.007414087653160095}
+{"pid": "64cbc2198e86cc81", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3730, "lp_first": -0.007363559678196907, "lp_mean": -0.0019244984727265547, "lp_min": -0.007363559678196907}
+{"pid": "093c647b176c6eab", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3520, "lp_first": -0.07343477755784988, "lp_mean": -0.015342873528425116, "lp_min": -0.07343477755784988}
+{"pid": "effeacad9275d865", "pred": "Brittany Cornwall Ireland Isle of Man Scotland Wales", "n_prompt_tokens": 3024, "lp_first": -0.2254020720720291, "lp_mean": -0.08893248936799512, "lp_min": -0.5916449427604675}
+{"pid": "76eafd4676e98fef", "pred": "Scottish Parliament", "n_prompt_tokens": 3314, "lp_first": -0.6096429824829102, "lp_mean": -0.1524654298718673, "lp_min": -0.6096429824829102}
+{"pid": "1225690e0e966e55", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4091, "lp_first": -0.020694060251116753, "lp_mean": -0.004672639717682614, "lp_min": -0.020694060251116753}
+{"pid": "6ab41732b170b0af", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4029, "lp_first": -0.03310111165046692, "lp_mean": -0.007037194522490608, "lp_min": -0.03310111165046692}
+{"pid": "b7014291d2deb829", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4314, "lp_first": -0.01571555621922016, "lp_mean": -0.0038430836635598097, "lp_min": -0.01571555621922016}
+{"pid": "afb793201b3c06b3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3269, "lp_first": -0.010070939548313618, "lp_mean": -0.0026377532899459766, "lp_min": -0.010070939548313618}
+{"pid": "15d123bb97cba60d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3677, "lp_first": -0.06370506435632706, "lp_mean": -0.0135070696155708, "lp_min": -0.06370506435632706}
+{"pid": "354cc9e2a47cb987", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3519, "lp_first": -0.08586817234754562, "lp_mean": -0.017675771892209015, "lp_min": -0.08586817234754562}
+{"pid": "2c621b0416f8dcbf", "pred": "Mockingjay Part 1", "n_prompt_tokens": 3423, "lp_first": -0.4651123881340027, "lp_mean": -0.16553054103652748, "lp_min": -0.4651123881340027}
+{"pid": "6f112e2a791ca923", "pred": "Mary Jo Catlett", "n_prompt_tokens": 3466, "lp_first": -0.5225780010223389, "lp_mean": -0.10453641382146088, "lp_min": -0.5225780010223389}
+{"pid": "15e21fbd73d9af4f", "pred": "Dottie Hinson", "n_prompt_tokens": 3333, "lp_first": -0.8784859776496887, "lp_mean": -0.339359392112965, "lp_min": -0.8784859776496887}
+{"pid": "8c3d7c57f7ab78c5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3823, "lp_first": -0.2589561939239502, "lp_mean": -0.0524249824209619, "lp_min": -0.2589561939239502}
+{"pid": "fbbeafbef2a136c7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3516, "lp_first": -0.020026275888085365, "lp_mean": -0.004676016993107624, "lp_min": -0.020026275888085365}
+{"pid": "1c9d37ca9f3a276d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3222, "lp_first": -0.006274879910051823, "lp_mean": -0.001805770573355403, "lp_min": -0.006274879910051823}
+{"pid": "334d23a66afe5523", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3183, "lp_first": -0.008704693987965584, "lp_mean": -0.0021401946592959574, "lp_min": -0.008704693987965584}
+{"pid": "5cabf3ed8c261537", "pred": "localised conflict", "n_prompt_tokens": 4052, "lp_first": -0.2291525900363922, "lp_mean": -0.05877720541320741, "lp_min": -0.2291525900363922}
+{"pid": "de9f699b5547bfbf", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3032, "lp_first": -0.017412178218364716, "lp_mean": -0.00425921280766488, "lp_min": -0.017412178218364716}
+{"pid": "63d6d4391bd1cec7", "pred": "Ahmet Zappa", "n_prompt_tokens": 3394, "lp_first": -0.8420968651771545, "lp_mean": -0.16855805155137205, "lp_min": -0.8420968651771545}
+{"pid": "92d86c4289a1218d", "pred": "Taoiseach", "n_prompt_tokens": 3631, "lp_first": -0.002672911621630192, "lp_mean": -0.0005834291238898004, "lp_min": -0.002672911621630192}
+{"pid": "c4e838f9116dfe73", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3455, "lp_first": -0.00043811736395582557, "lp_mean": -0.0007486025086109293, "lp_min": -0.0031431340612471104}
+{"pid": "88fb7b34c4183b75", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3481, "lp_first": -0.018887316808104515, "lp_mean": -0.004502989735192387, "lp_min": -0.018887316808104515}
+{"pid": "5fa56910691fc1af", "pred": "Ellie Kemper", "n_prompt_tokens": 3297, "lp_first": -0.0006391151691786945, "lp_mean": -0.0007898928442941156, "lp_min": -0.003301885211840272}
+{"pid": "23db93a699d06117", "pred": "George Harrison", "n_prompt_tokens": 3322, "lp_first": -0.12942779064178467, "lp_mean": -0.04331075877416642, "lp_min": -0.12942779064178467}
+{"pid": "e3b32a3ce635bc93", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2793, "lp_first": -0.451176255941391, "lp_mean": -0.09076249678801104, "lp_min": -0.451176255941391}
+{"pid": "b10e2e1004fdb307", "pred": "Eric Van Lustbader's novel", "n_prompt_tokens": 3304, "lp_first": -0.13211047649383545, "lp_mean": -0.17087649640768632, "lp_min": -0.4187019169330597}
+{"pid": "73eab3073b4f9bbf", "pred": "fleur de lis", "n_prompt_tokens": 3491, "lp_first": -0.5696161985397339, "lp_mean": -0.186479646889984, "lp_min": -0.5696161985397339}
+{"pid": "f9c0312b943ff4e7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3489, "lp_first": -0.4557840824127197, "lp_mean": -0.09189041412028018, "lp_min": -0.4557840824127197}
+{"pid": "e8b17185f8d5c67f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3315, "lp_first": -0.9313183426856995, "lp_mean": -0.18671116274681482, "lp_min": -0.9313183426856995}
+{"pid": "572479a0919cd8c1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3508, "lp_first": -0.29123079776763916, "lp_mean": -0.058676353998453126, "lp_min": -0.29123079776763916}
+{"pid": "82b09147b4d1052b", "pred": "Georgetown", "n_prompt_tokens": 3798, "lp_first": -0.0002734287118073553, "lp_mean": -0.000130917178770081, "lp_min": -0.0002734287118073553}
+{"pid": "59cf7d0257088139", "pred": "1970", "n_prompt_tokens": 3826, "lp_first": -0.09595610946416855, "lp_mean": -0.09861674740595845, "lp_min": -0.3970876932144165}
+{"pid": "a9f0ed8374a68873", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3811, "lp_first": -0.0016505202511325479, "lp_mean": -0.0009223059829309932, "lp_min": -0.002673862734809518}
+{"pid": "64fa2286933c3291", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3271, "lp_first": -0.019385989755392075, "lp_mean": -0.004424777271378843, "lp_min": -0.019385989755392075}
+{"pid": "e99a0b8add51778b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3250, "lp_first": -0.2312743365764618, "lp_mean": -0.047077032484503435, "lp_min": -0.2312743365764618}
+{"pid": "3193412ffc6d81f7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3515, "lp_first": -0.23245589435100555, "lp_mean": -0.047110452794004234, "lp_min": -0.23245589435100555}
+{"pid": "6bd92faea3bb9487", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3720, "lp_first": -0.001302347518503666, "lp_mean": -0.0010099641389388126, "lp_min": -0.0035121680703014135}
+{"pid": "212823c09c429aeb", "pred": "Emilia Galotti", "n_prompt_tokens": 3598, "lp_first": -0.06389620155096054, "lp_mean": -0.01281490580040554, "lp_min": -0.06389620155096054}
+{"pid": "02fd2c706d4cbb51", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3297, "lp_first": -0.20067225396633148, "lp_mean": -0.040589999550502395, "lp_min": -0.20067225396633148}
+{"pid": "e4dcf439cd176411", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3514, "lp_first": -0.02906607650220394, "lp_mean": -0.006398185395300971, "lp_min": -0.02906607650220394}
+{"pid": "b65dc23c4b587f97", "pred": "Ben Affleck played Randall in Dazed and Confused.", "n_prompt_tokens": 3414, "lp_first": -0.009694402106106281, "lp_mean": -0.053005469998302385, "lp_min": -0.526864230632782}
+{"pid": "15e0577ca1eb8a4d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3275, "lp_first": -0.0019458661554381251, "lp_mean": -0.0010340659358917038, "lp_min": -0.002969857305288315}
+{"pid": "3dc38df963a2b96d", "pred": "Negations", "n_prompt_tokens": 2884, "lp_first": -0.49574488401412964, "lp_mean": -0.6094439226338485, "lp_min": -1.3325519561767578}
+{"pid": "d5e80eb1bd9a8d57", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2888, "lp_first": -0.0012072187382727861, "lp_mean": -0.0007351009422563948, "lp_min": -0.0024164305068552494}
+{"pid": "9e54da9251b26b51", "pred": "T.K. Nupton thought Soames' existence was significant and worthy of detailed documentation.", "n_prompt_tokens": 2893, "lp_first": -0.3024328351020813, "lp_mean": -0.21443924459023264, "lp_min": -1.0220147371292114}
+{"pid": "2afee238501f67d3", "pred": "Susilo Bambang Yudhoyono", "n_prompt_tokens": 3621, "lp_first": -0.145720973610878, "lp_mean": -0.013503893707831015, "lp_min": -0.145720973610878}
+{"pid": "19b4877fdb8c5d73", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2890, "lp_first": -0.6451295018196106, "lp_mean": -0.12948220590988058, "lp_min": -0.6451295018196106}
+{"pid": "0a84dfd70c48cdb5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2891, "lp_first": -0.0070882756263017654, "lp_mean": -0.0018285803169419523, "lp_min": -0.0070882756263017654}
+{"pid": "5112bf871a92ae53", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3523, "lp_first": -0.0023061842657625675, "lp_mean": -0.0009919688491208944, "lp_min": -0.0024077491834759712}
+{"pid": "5e96aec43ab75393", "pred": "Key Largo", "n_prompt_tokens": 3376, "lp_first": -0.6007945537567139, "lp_mean": -0.1502791562342054, "lp_min": -0.6007945537567139}
+{"pid": "049853a14364ba47", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3375, "lp_first": -0.0009445258183404803, "lp_mean": -0.0008995587445497222, "lp_min": -0.003306400263682008}
+{"pid": "9d22105f1796e3e5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3530, "lp_first": -0.01692541316151619, "lp_mean": -0.003991999602476426, "lp_min": -0.01692541316151619}
+{"pid": "8b10fec107940fb3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3212, "lp_first": -0.0031537103932350874, "lp_mean": -0.0012179960802313871, "lp_min": -0.0031537103932350874}
+{"pid": "e8b17671b82c2fcb", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3358, "lp_first": -0.004009423777461052, "lp_mean": -0.0016197010895666608, "lp_min": -0.004009423777461052}
+{"pid": "2eaba32c24a3249b", "pred": "Benny Beaver", "n_prompt_tokens": 3756, "lp_first": -2.4914430468925275e-05, "lp_mean": -8.970413771791641e-06, "lp_min": -2.4914430468925275e-05}
+{"pid": "49d06f63cfc6c8d7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 2900, "lp_first": -0.20305539667606354, "lp_mean": -0.041424933221424, "lp_min": -0.20305539667606354}
+{"pid": "5eb8c6e989bbc9c9", "pred": "Silver Lake", "n_prompt_tokens": 3520, "lp_first": -0.007122246082872152, "lp_mean": -0.004172578842068712, "lp_min": -0.007122246082872152}
+{"pid": "a4e7c588fcf5eaed", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3389, "lp_first": -0.1968013197183609, "lp_mean": -0.04000390491519283, "lp_min": -0.1968013197183609}
+{"pid": "448e7120e59d7241", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3393, "lp_first": -0.2027612030506134, "lp_mean": -0.04114773413457442, "lp_min": -0.2027612030506134}
+{"pid": "3a6fd65d6311baa3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3367, "lp_first": -0.003879759693518281, "lp_mean": -0.0013930942594925, "lp_min": -0.003879759693518281}
+{"pid": "ea981f3310c1202f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3136, "lp_first": -0.013394488953053951, "lp_mean": -0.0036328226944533524, "lp_min": -0.013394488953053951}
+{"pid": "60aab641eec57537", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3942, "lp_first": -0.002196639310568571, "lp_mean": -0.001223524237593665, "lp_min": -0.00355124962516129}
+{"pid": "ddaf9a4689d8837d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3862, "lp_first": -0.024963069707155228, "lp_mean": -0.00543859595691174, "lp_min": -0.024963069707155228}
+{"pid": "3fcba4b9c2965de9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3770, "lp_first": -0.03361257538199425, "lp_mean": -0.007730884877400967, "lp_min": -0.03361257538199425}
+{"pid": "58b75ff937c7f539", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3673, "lp_first": -0.005457146558910608, "lp_mean": -0.0018031790539680514, "lp_min": -0.005457146558910608}
+{"pid": "2290bc30b5ec19bd", "pred": "Santa Clara", "n_prompt_tokens": 3710, "lp_first": -0.0733080506324768, "lp_mean": -0.23705701033228857, "lp_min": -0.6378613114356995}
+{"pid": "c43e493b9fd6e71d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3156, "lp_first": -0.0039952946826815605, "lp_mean": -0.0016511413541593356, "lp_min": -0.004112122114747763}
+{"pid": "7a19490792fac5c1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3774, "lp_first": -0.10855404287576675, "lp_mean": -0.02232983031290132, "lp_min": -0.10855404287576675}
+{"pid": "37fb3a14d711bb0b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3836, "lp_first": -0.017269711941480637, "lp_mean": -0.004080917422834318, "lp_min": -0.017269711941480637}
+{"pid": "c794281b0852b401", "pred": "Billie Jean King Cup", "n_prompt_tokens": 3170, "lp_first": -0.18668337166309357, "lp_mean": -0.03152482249909738, "lp_min": -0.18668337166309357}
+{"pid": "a208f5df6db6ac5b", "pred": "ATS-6", "n_prompt_tokens": 4147, "lp_first": -0.0017415608745068312, "lp_mean": -0.00046092963225419226, "lp_min": -0.0017415608745068312}
+{"pid": "4a195082e41093b3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3572, "lp_first": -0.009698770008981228, "lp_mean": -0.0026172416048211742, "lp_min": -0.009698770008981228}
+{"pid": "3ac56f52abefaeb7", "pred": "Aaron Benward Scott Reeves", "n_prompt_tokens": 3534, "lp_first": -0.5043267607688904, "lp_mean": -0.09218016620980052, "lp_min": -0.5043267607688904}
+{"pid": "abeda33d72ba3447", "pred": "Mila Kunis", "n_prompt_tokens": 3308, "lp_first": -0.3829607367515564, "lp_mean": -0.2293148137407101, "lp_min": -0.725834310054779}
+{"pid": "bcee6ea905441b45", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3986, "lp_first": -0.0004170263418927789, "lp_mean": -0.00047477897260250757, "lp_min": -0.0017241863533854485}
+{"pid": "4764062ed6ea94bd", "pred": "Lucy Mack Smith", "n_prompt_tokens": 3434, "lp_first": -0.04832884296774864, "lp_mean": -0.018201910812786083, "lp_min": -0.04832884296774864}
+{"pid": "fe145c791fc7a17f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3540, "lp_first": -0.04189620912075043, "lp_mean": -0.009300848658676841, "lp_min": -0.04189620912075043}
+{"pid": "92918bf8d8b4f629", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3335, "lp_first": -0.0009274948388338089, "lp_mean": -0.000977246056208969, "lp_min": -0.0037028100341558456}
+{"pid": "1fe088ad36f86fe9", "pred": "Sonic Mania", "n_prompt_tokens": 3396, "lp_first": -0.0032467530108988285, "lp_mean": -0.0013085286786918005, "lp_min": -0.003276101779192686}
+{"pid": "bedef4355c3c9c07", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3491, "lp_first": -0.026194659993052483, "lp_mean": -0.005870102177323133, "lp_min": -0.026194659993052483}
+{"pid": "7ef283e8893547ad", "pred": "Not Enough Info", "n_prompt_tokens": 3564, "lp_first": -0.613642156124115, "lp_mean": -0.2930481105902345, "lp_min": -0.613642156124115}
+{"pid": "4013a15e745d4cfb", "pred": "1949", "n_prompt_tokens": 3681, "lp_first": -0.20937030017375946, "lp_mean": -0.09519283054014523, "lp_min": -0.2663530707359314}
+{"pid": "1282cb4dcbece9c3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3457, "lp_first": -0.003984251990914345, "lp_mean": -0.0012815954643883743, "lp_min": -0.003984251990914345}
+{"pid": "6e9c085b93f3f2dd", "pred": "Susilo Bambang Yudhoyono", "n_prompt_tokens": 3602, "lp_first": -0.011613382957875729, "lp_mean": -0.001060617104942904, "lp_min": -0.011613382957875729}
+{"pid": "5cf6e963860d76b3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3320, "lp_first": -0.05876109004020691, "lp_mean": -0.012360055043882313, "lp_min": -0.05876109004020691}
+{"pid": "b4ad9ea96c672cb9", "pred": "Jack Kirby", "n_prompt_tokens": 3512, "lp_first": -0.0026932416949421167, "lp_mean": -0.001130887218702507, "lp_min": -0.0026932416949421167}
+{"pid": "6e2001870a03ef55", "pred": "2005", "n_prompt_tokens": 3450, "lp_first": -0.028742147609591484, "lp_mean": -0.007140288468144717, "lp_min": -0.028742147609591484}
+{"pid": "a3aefad50fc6010d", "pred": "Poplarville", "n_prompt_tokens": 3713, "lp_first": -0.0019031523261219263, "lp_mean": -0.03221283476142389, "lp_min": -0.12641772627830505}
+{"pid": "d102023cce07bc7f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3707, "lp_first": -0.0010824303608387709, "lp_mean": -0.0007725524768829928, "lp_min": -0.0024737492203712463}
+{"pid": "49f62876148d7cd5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4066, "lp_first": -0.011059768497943878, "lp_mean": -0.0029644098075550574, "lp_min": -0.011059768497943878}
+{"pid": "0127508ccadab685", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3449, "lp_first": -0.05397237464785576, "lp_mean": -0.011606964152451837, "lp_min": -0.05397237464785576}
+{"pid": "3e3428dc31d67af1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3747, "lp_first": -0.0005598884890787303, "lp_mean": -0.0008076550875557587, "lp_min": -0.003081337781623006}
+{"pid": "198697a6498d19c5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3628, "lp_first": -0.0008521024719811976, "lp_mean": -0.0007810921332747966, "lp_min": -0.0028234163764864206}
+{"pid": "ff6ebc9d1e82d137", "pred": "Lowell", "n_prompt_tokens": 3777, "lp_first": -0.09807690232992172, "lp_mean": -0.032716459655290464, "lp_min": -0.09807690232992172}
+{"pid": "0d775ee4ff31c8a5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3390, "lp_first": -0.0010536124464124441, "lp_mean": -0.0010778725536511047, "lp_min": -0.0038536349311470985}
+{"pid": "2b92850148ca7bab", "pred": "Charlotte Bront\u00eb", "n_prompt_tokens": 3088, "lp_first": -0.2842629849910736, "lp_mean": -0.0573316008943948, "lp_min": -0.2842629849910736}
+{"pid": "af85853088bf6e39", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3359, "lp_first": -0.004308584611862898, "lp_mean": -0.001355334057188884, "lp_min": -0.004308584611862898}
+{"pid": "4cb9745298e93af7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3559, "lp_first": -0.017286349087953568, "lp_mean": -0.00411737278009241, "lp_min": -0.017286349087953568}
+{"pid": "2e25cf56b92de1f9", "pred": "Katy Perry", "n_prompt_tokens": 3643, "lp_first": -0.015836773440241814, "lp_mean": -0.0039874151318599615, "lp_min": -0.015836773440241814}
+{"pid": "83165d9ef19be899", "pred": "British", "n_prompt_tokens": 3420, "lp_first": -0.010344342328608036, "lp_mean": -0.006019507651217282, "lp_min": -0.010344342328608036}
+{"pid": "8ee444ff79546f69", "pred": "Leucippus", "n_prompt_tokens": 3106, "lp_first": -0.09088991582393646, "lp_mean": -0.018256218094165888, "lp_min": -0.09088991582393646}
+{"pid": "f4a372d8a00d3cc9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3550, "lp_first": -0.0038246591575443745, "lp_mean": -0.0015784231560246552, "lp_min": -0.0038246591575443745}
+{"pid": "b5cd65432132a57f", "pred": "35", "n_prompt_tokens": 3409, "lp_first": -0.04237714409828186, "lp_mean": -0.014248001001154384, "lp_min": -0.04237714409828186}
+{"pid": "1eec1e4e28db7249", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3700, "lp_first": -0.06945747137069702, "lp_mean": -0.014462227205149248, "lp_min": -0.06945747137069702}
+{"pid": "94d849f1b519ffbf", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3749, "lp_first": -0.006934741046279669, "lp_mean": -0.001850782653400529, "lp_min": -0.006934741046279669}
+{"pid": "6a1e533aa77a7345", "pred": "Colin Firth", "n_prompt_tokens": 3482, "lp_first": -0.05631833150982857, "lp_mean": -0.011393969481440535, "lp_min": -0.05631833150982857}
+{"pid": "9eb9eab2b0270bb1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3549, "lp_first": -0.1263362020254135, "lp_mean": -0.02570906132023083, "lp_min": -0.1263362020254135}
+{"pid": "384c2292f02fec5d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3277, "lp_first": -0.4496651887893677, "lp_mean": -0.09060698729044817, "lp_min": -0.4496651887893677}
+{"pid": "8a53efaccc2c30a9", "pred": "American", "n_prompt_tokens": 3145, "lp_first": -0.44628503918647766, "lp_mean": -0.2231565264883102, "lp_min": -0.44628503918647766}
+{"pid": "492f142530d62819", "pred": "McMaster", "n_prompt_tokens": 3495, "lp_first": -0.00439321156591177, "lp_mean": -0.004242838816329216, "lp_min": -0.007933888584375381}
+{"pid": "66eb9c84a4f60ca5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3397, "lp_first": -0.03810223564505577, "lp_mean": -0.008037239931582008, "lp_min": -0.03810223564505577}
+{"pid": "0026ad13ab1b16b1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3713, "lp_first": -0.006206287071108818, "lp_mean": -0.002162300655072613, "lp_min": -0.006206287071108818}
+{"pid": "d4b47a3d65b0e9ff", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3429, "lp_first": -0.05204286798834801, "lp_mean": -0.010923875461594434, "lp_min": -0.05204286798834801}
+{"pid": "05174f5c2d4467f9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3341, "lp_first": -0.001465438399463892, "lp_mean": -0.001027176326533663, "lp_min": -0.0034121407661587}
+{"pid": "15ca39df733ca423", "pred": "Socrates", "n_prompt_tokens": 3093, "lp_first": -0.3921918272972107, "lp_mean": -0.19772850968972003, "lp_min": -0.3921918272972107}
+{"pid": "abe3753b82d00597", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3579, "lp_first": -0.11669217795133591, "lp_mean": -0.024097465397244378, "lp_min": -0.11669217795133591}
+{"pid": "7525c3bc3124ab93", "pred": "Rona Ambrose", "n_prompt_tokens": 3694, "lp_first": -0.39327049255371094, "lp_mean": -0.07883572364007704, "lp_min": -0.39327049255371094}
+{"pid": "102ab3e40522a80b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3348, "lp_first": -0.0420743003487587, "lp_mean": -0.008902428808505647, "lp_min": -0.0420743003487587}
+{"pid": "dde2a828ea37c377", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3565, "lp_first": -0.012443053536117077, "lp_mean": -0.003198607195554359, "lp_min": -0.012443053536117077}
+{"pid": "6cf86789d8219aef", "pred": "International Society Study Origin Life", "n_prompt_tokens": 3500, "lp_first": -0.49344688653945923, "lp_mean": -0.09263642603036715, "lp_min": -0.49344688653945923}
+{"pid": "41ecc1a5d5a19399", "pred": "Jim and Dave fight over Daisy.", "n_prompt_tokens": 4339, "lp_first": -0.06882381439208984, "lp_mean": -0.3139074771493142, "lp_min": -1.5420091152191162}
+{"pid": "867d5c4e5615facd", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4339, "lp_first": -0.021462446078658104, "lp_mean": -0.004761022842740203, "lp_min": -0.021462446078658104}
+{"pid": "4c3f47f844892945", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4339, "lp_first": -0.02020363323390484, "lp_mean": -0.004599921225781145, "lp_min": -0.02020363323390484}
+{"pid": "a43e53f701bf0919", "pred": "Eatonville", "n_prompt_tokens": 4340, "lp_first": -0.4429589807987213, "lp_mean": -0.11075205343433936, "lp_min": -0.4429589807987213}
+{"pid": "e61e2c6e49fd9fd1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4342, "lp_first": -0.663165271282196, "lp_mean": -0.13319649260383812, "lp_min": -0.663165271282196}
+{"pid": "1c123d4fb4f8069f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3414, "lp_first": -0.01173627469688654, "lp_mean": -0.0028999899516747975, "lp_min": -0.01173627469688654}
+{"pid": "7dbd0dcabb7b86a9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 3148, "lp_first": -0.08732771128416061, "lp_mean": -0.018308247612731067, "lp_min": -0.08732771128416061}
+{"pid": "87eca416ef3109cb", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 5486, "lp_first": -0.000595034915022552, "lp_mean": -0.0007510100573654199, "lp_min": -0.0030005217995494604}
+{"pid": "08659a3f2989ad0f", "pred": "Tomoko dies.", "n_prompt_tokens": 5485, "lp_first": -0.03142225742340088, "lp_mean": -0.10004295829753573, "lp_min": -0.45217418670654297}
+{"pid": "c9cc333860d23b1f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 5488, "lp_first": -0.0008203001925721765, "lp_mean": -0.0007691926212828548, "lp_min": -0.0027465024031698704}
+{"pid": "8e53dab635efdb0d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 5487, "lp_first": -0.014774315059185028, "lp_mean": -0.0033889350498611747, "lp_min": -0.014774315059185028}
+{"pid": "c2d9e44655cdb1f5", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 5491, "lp_first": -0.00038509105797857046, "lp_mean": -0.0007710604608746508, "lp_min": -0.0031414704862982035}
+{"pid": "d405f79a37de86ef", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 5490, "lp_first": -0.0005433275364339352, "lp_mean": -0.0007815655371359754, "lp_min": -0.0031793781090527773}
+{"pid": "91d9390e387404cb", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 5495, "lp_first": -0.000690460205078125, "lp_mean": -0.0006682690620436916, "lp_min": -0.0024216631427407265}
+{"pid": "433c62295b8d5741", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4876, "lp_first": -0.7715350985527039, "lp_mean": -0.15488307657251427, "lp_min": -0.7715350985527039}
+{"pid": "e11cd69e621da94d", "pred": "MIA", "n_prompt_tokens": 4878, "lp_first": -0.14477530121803284, "lp_mean": -0.1338594407813313, "lp_min": -0.2560917139053345}
+{"pid": "fc40dccb4c7102c3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4881, "lp_first": -0.009903699159622192, "lp_mean": -0.0024682282044068415, "lp_min": -0.009903699159622192}
+{"pid": "5456a7fa0cc89f99", "pred": "American", "n_prompt_tokens": 4951, "lp_first": -0.0001431601122021675, "lp_mean": -7.479869645976578e-05, "lp_min": -0.0001431601122021675}
+{"pid": "eec3c2cb045c1f8f", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4953, "lp_first": -0.009141732007265091, "lp_mean": -0.0023591689000568294, "lp_min": -0.009141732007265091}
+{"pid": "9ed3282dc1ee0933", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4955, "lp_first": -0.12217289954423904, "lp_mean": -0.024951759776195105, "lp_min": -0.12217289954423904}
+{"pid": "cdb38538ea898909", "pred": "Aunt", "n_prompt_tokens": 4955, "lp_first": -0.09639289975166321, "lp_mean": -0.03216060914382979, "lp_min": -0.09639289975166321}
+{"pid": "b07a968f1b118a6d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4957, "lp_first": -0.01804705522954464, "lp_mean": -0.004303405896462209, "lp_min": -0.01804705522954464}
+{"pid": "f63d21129428eb6d", "pred": "talked", "n_prompt_tokens": 4957, "lp_first": -0.08593424409627914, "lp_mean": -0.22671467809595924, "lp_min": -0.5942010879516602}
+{"pid": "483a455f8096c92d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6378, "lp_first": -0.0008230397943407297, "lp_mean": -0.0009186054667225108, "lp_min": -0.003685350762680173}
+{"pid": "e8d675e936771d21", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6380, "lp_first": -0.027012325823307037, "lp_mean": -0.0061885922402780125, "lp_min": -0.027012325823307037}
+{"pid": "fb1225595b9b774b", "pred": "Charles", "n_prompt_tokens": 4959, "lp_first": -0.26129838824272156, "lp_mean": -0.13091418574913405, "lp_min": -0.26129838824272156}
+{"pid": "6a21b483259639a3", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4961, "lp_first": -0.0009545299108140171, "lp_mean": -0.00079351723934451, "lp_min": -0.002827339107170701}
+{"pid": "b9c2c3f2ebc566fb", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4960, "lp_first": -0.002871202304959297, "lp_mean": -0.0014093669296926237, "lp_min": -0.003663615556433797}
+{"pid": "9ecaab48b2563309", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4962, "lp_first": -0.008883124217391014, "lp_mean": -0.002578589266340714, "lp_min": -0.008883124217391014}
+{"pid": "138f9bed34b0e8b1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4960, "lp_first": -0.013917422853410244, "lp_mean": -0.003419745411702024, "lp_min": -0.013917422853410244}
+{"pid": "284cef392b3c70fb", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4963, "lp_first": -0.004149874206632376, "lp_mean": -0.0016621161921648309, "lp_min": -0.004149874206632376}
+{"pid": "9e4d404a6efa12d9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4968, "lp_first": -0.00945672020316124, "lp_mean": -0.0024321832239365903, "lp_min": -0.00945672020316124}
+{"pid": "e1cad55775956045", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4970, "lp_first": -0.000832568621262908, "lp_mean": -0.0006702227616187884, "lp_min": -0.0023852726444602013}
+{"pid": "7109823623c18761", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 4975, "lp_first": -0.5950074195861816, "lp_mean": -0.11990893675865663, "lp_min": -0.5950074195861816}
+{"pid": "a8f966e09693cbad", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 7950, "lp_first": -0.6748758554458618, "lp_mean": -0.13543503101118404, "lp_min": -0.6748758554458618}
+{"pid": "ecddc9def5e4363d", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 7955, "lp_first": -0.9033951163291931, "lp_mean": -0.18118003740300992, "lp_min": -0.9033951163291931}
+{"pid": "d84a4d04cc89df03", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 7953, "lp_first": -0.5044748187065125, "lp_mean": -0.10127882854194467, "lp_min": -0.5044748187065125}
+{"pid": "cb41f9a7ad3efd91", "pred": "Auld Lang Syne", "n_prompt_tokens": 7955, "lp_first": -4.410646579344757e-05, "lp_mean": -1.2934006671609192e-05, "lp_min": -4.410646579344757e-05}
+{"pid": "ca99752adba34113", "pred": "wickedness, justice, redemption, loyalty, power", "n_prompt_tokens": 6219, "lp_first": -0.3077176809310913, "lp_mean": -0.4046994672554547, "lp_min": -2.0238537788391113}
+{"pid": "a4acb10ea3095b33", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6221, "lp_first": -0.0533825121819973, "lp_mean": -0.01146389735140474, "lp_min": -0.0533825121819973}
+{"pid": "8f6e8c022c4e5fe7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6221, "lp_first": -0.6427521109580994, "lp_mean": -0.12939594268127622, "lp_min": -0.6427521109580994}
+{"pid": "270ccaa46d9968b7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6224, "lp_first": -0.001719545223750174, "lp_mean": -0.0011833925743303553, "lp_min": -0.004037206526845694}
+{"pid": "9d3deb3df9bbf64f", "pred": "Auld Lang Syne", "n_prompt_tokens": 7963, "lp_first": -1.1920858014491387e-05, "lp_mean": -1.0828057381691755e-05, "lp_min": -3.0278701160568744e-05}
+{"pid": "5b39c8f6761d69db", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6182, "lp_first": -0.17071644961833954, "lp_mean": -0.03467170872172574, "lp_min": -0.17071644961833954}
+{"pid": "c74a0309b397364b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6180, "lp_first": -0.0076074181124567986, "lp_mean": -0.00213023536343826, "lp_min": -0.0076074181124567986}
+{"pid": "e7192cf7ed7e27ed", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6182, "lp_first": -0.43154481053352356, "lp_mean": -0.08692641377556357, "lp_min": -0.43154481053352356}
+{"pid": "260bc330a26e67a7", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 6195, "lp_first": -0.000653411028906703, "lp_mean": -0.001074691417397844, "lp_min": -0.004559240769594908}
+{"pid": "85df92625dc398fb", "pred": "Jezzie Pipkin", "n_prompt_tokens": 10606, "lp_first": -0.8549685478210449, "lp_mean": -0.16104777208041318, "lp_min": -0.8549685478210449}
+{"pid": "b64c996b0789eef1", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 10604, "lp_first": -0.001177094760350883, "lp_mean": -0.0008146595182552119, "lp_min": -0.0024645926896482706}
+{"pid": "361e9fb6867448cf", "pred": "Bruce Joel Rubin", "n_prompt_tokens": 10607, "lp_first": -0.4621165990829468, "lp_mean": -0.11554208374684549, "lp_min": -0.4621165990829468}
+{"pid": "68490ce7e087f8d9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 10608, "lp_first": -0.12019017338752747, "lp_mean": -0.024485201450988824, "lp_min": -0.12019017338752747}
+{"pid": "e86e7ce867c8b1bd", "pred": "Causes hallucinations and transforms appearance", "n_prompt_tokens": 10610, "lp_first": -0.13244834542274475, "lp_mean": -0.25146639476224664, "lp_min": -0.7324178218841553}
+{"pid": "9a9e185deab3d889", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 10610, "lp_first": -0.0042352271266281605, "lp_mean": -0.0016071088803073508, "lp_min": -0.0042352271266281605}
+{"pid": "825cceecaa4a39eb", "pred": "DOORMAN", "n_prompt_tokens": 10617, "lp_first": -0.0015704215038567781, "lp_mean": -0.0016086073885617225, "lp_min": -0.004615843296051025}
+{"pid": "b1d206e265bd436b", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 13081, "lp_first": -0.08948353677988052, "lp_mean": -0.018588396568520692, "lp_min": -0.08948353677988052}
+{"pid": "db779946506aecc9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 13083, "lp_first": -0.0035444789100438356, "lp_mean": -0.0014992859014455462, "lp_min": -0.003765517845749855}
+{"pid": "c364bfd87d2364c9", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 13083, "lp_first": -0.015428711660206318, "lp_mean": -0.0037770038251437655, "lp_min": -0.015428711660206318}
+{"pid": "ab940863c4aaba19", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 13085, "lp_first": -0.00024875884992070496, "lp_mean": -0.0008623321737104561, "lp_min": -0.00373582704924047}
+{"pid": "2846527a12c05b17", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 13415, "lp_first": -0.08051294088363647, "lp_mean": -0.01687747827672865, "lp_min": -0.08051294088363647}
+{"pid": "2bc5db65b8da8c05", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 13423, "lp_first": -0.01217940915375948, "lp_mean": -0.0031759437479195185, "lp_min": -0.01217940915375948}
+{"pid": "d947399bb9e43689", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 13418, "lp_first": -0.06262287497520447, "lp_mean": -0.01319637913547922, "lp_min": -0.06262287497520447}
+{"pid": "59eb03267c66cf83", "pred": "NOT ENOUGH INFO", "n_prompt_tokens": 13420, "lp_first": -0.2126002311706543, "lp_mean": -0.04354739933914971, "lp_min": -0.2126002311706543}
+{"pid": "e026d50c4c3f4d31", "pred": "Marriage to Gravener.", "n_prompt_tokens": 31419, "lp_first": -1.02187979221344, "lp_mean": -0.24740020780558325, "lp_min": -1.02187979221344}
+{"pid": "f9c637deed31a2dd", "pred": "To seek revenge on Baron Conrad.", "n_prompt_tokens": 31529, "lp_first": -0.08825887739658356, "lp_mean": -0.3434089119389796, "lp_min": -1.4802495241165161}
+{"pid": "4c443c14137fafb1", "pred": "Educated for social grace and fashion.", "n_prompt_tokens": 31453, "lp_first": -1.0995619297027588, "lp_mean": -0.5448346890282905, "lp_min": -1.6524500846862793}
+{"pid": "f9b8cc2a680a19c1", "pred": "To support the family financially.", "n_prompt_tokens": 31456, "lp_first": -0.055834587663412094, "lp_mean": -0.4065944813186369, "lp_min": -2.1173484325408936}
+{"pid": "f15e811c361683ad", "pred": "Ann's partiality towards her brother and her own fluctuating disposition.", "n_prompt_tokens": 31458, "lp_first": -0.4230388402938843, "lp_mean": -0.5639984346122068, "lp_min": -1.5380300283432007}
+{"pid": "214c62627f777ea5", "pred": "Eliza favors her son over her daughter.", "n_prompt_tokens": 31459, "lp_first": -0.04192821681499481, "lp_mean": -0.050389452478748355, "lp_min": -0.4372294843196869}
+{"pid": "2a13da51f4eeb695", "pred": "Nothing, Eliza did not request anything of Mary on her death bed.", "n_prompt_tokens": 31463, "lp_first": -0.9443579912185669, "lp_mean": -0.23916486925618896, "lp_min": -0.9504311084747314}
+{"pid": "0be00e20b6e2f92d", "pred": "Reading novels and playing with dogs.", "n_prompt_tokens": 31468, "lp_first": -0.9730327129364014, "lp_mean": -0.29306044774392603, "lp_min": -1.1406924724578857}
+{"pid": "58ac05a06ccc1a59", "pred": "2419 A.D.", "n_prompt_tokens": 31529, "lp_first": -0.004766530357301235, "lp_mean": -0.003142784276988664, "lp_min": -0.020268818363547325}
+{"pid": "b2334d63415b6b31", "pred": "The Sinsings", "n_prompt_tokens": 31529, "lp_first": -0.5106738209724426, "lp_mean": -0.13991978573712913, "lp_min": -0.5106738209724426}
+{"pid": "c82ad3deb1cdb247", "pred": "Bad Bloods' airship", "n_prompt_tokens": 31529, "lp_first": -0.3814195990562439, "lp_mean": -0.07917697533542066, "lp_min": -0.3814195990562439}
+{"pid": "800e7588bce0d061", "pred": "2419 A.D.", "n_prompt_tokens": 31529, "lp_first": -0.02289014868438244, "lp_mean": -0.004054873551281979, "lp_min": -0.02289014868438244}
+{"pid": "1440cf8dffb875eb", "pred": "First World War", "n_prompt_tokens": 31529, "lp_first": -0.6754554510116577, "lp_mean": -0.16912416790728457, "lp_min": -0.6754554510116577}
+{"pid": "8f26b353bb081b09", "pred": "Because he has knowledge of 20th century warfare and tactics.", "n_prompt_tokens": 31529, "lp_first": -0.0358167365193367, "lp_mean": -0.38210875702664565, "lp_min": -0.8761890530586243}
+{"pid": "2149a03cca8bee17", "pred": "Wyoming Valley", "n_prompt_tokens": 31529, "lp_first": -0.012376648373901844, "lp_mean": -0.0031477436313025464, "lp_min": -0.012376648373901844}

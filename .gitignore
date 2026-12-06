@@ -1,0 +1,14 @@
+__pycache__/
+.deepeval/
+cache/
+data/
+labels/
+prompts/
+models/
+figures/
+log*.txt
+*.pkl
+*.pt
+*.safetensors
+kaggle.json
+.env

@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+transformers
+tiktoken
+huggingface_hub
+datasets
+spacy
+sentence-transformers
+llmlingua
+# GPU only (run_reader.py); the paper used vLLM 0.34
+vllm==0.34

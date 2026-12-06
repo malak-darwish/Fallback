@@ -1,0 +1,8 @@
+category,hotpotqa,musique,narrativeqa
+kept: reader correct,64,35,23
+kept: reader wrong even with full context,33,69,36
+"kept: reader wrong, but right with full context",15,24,12
+lost: RECOVERED,5,0,1
+"lost: fired, answer not restored",3,5,13
+lost: gate did not fire,12,6,7
+"lost: restored, reader still wrong",5,3,8
